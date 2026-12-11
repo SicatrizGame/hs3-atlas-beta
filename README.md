@@ -21,3 +21,5 @@ O Atlas importa as coletas disponíveis no save. Avistamentos passam a aparecer 
 - Desinstalação pelo instalador ou em **Aplicativos instalados** do Windows, com o Atlas e o HS3 fechados. O histórico do beta e o save são preservados.
 
 Ao relatar um problema, informe sua versão do Windows, a build do HS3, os componentes escolhidos e o passo em que ocorreu o erro. Uma captura da mensagem já ajuda. Evite anexar o save ou dados pessoais.
+
+## Tutorial completo do Atlas (mod): https://youtu.be/vmek7mkea5A
