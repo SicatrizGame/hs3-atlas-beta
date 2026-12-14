@@ -4,7 +4,9 @@ Teste fechado do Atlas para Windows e do Livro de Caça dentro do Hunting Simula
 
 ## Download e requisitos
 
-Abra a [pré-release v0.1.0-beta.2](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.2) e baixe **Instalar HS3 Atlas Beta.exe** na seção **Assets**. Este beta requer Windows de 64 bits e HS3 instalado pela Steam nas builds 26804087 ou 27227606. O instalador inclui o carregador e o importador e funciona sem downloads adicionais.
+[![Baixar HS3 Atlas Beta 0.1.0-beta.4 para Windows](https://img.shields.io/badge/Baixar_HS3_Atlas-v0.1.0--beta.4-707C43?style=for-the-badge)](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.4/Instalar.HS3.Atlas.Beta.exe)
+
+Este beta requer Windows de 64 bits e HS3 instalado pela Steam nas builds 26804087 ou 27227606. O instalador inclui o carregador e o importador e funciona sem downloads adicionais.
 
 ## Instalação
 
@@ -14,6 +16,10 @@ Abra a [pré-release v0.1.0-beta.2](https://github.com/SicatrizGame/hs3-atlas-be
 
 O Atlas importa as coletas disponíveis no save. Avistamentos passam a aparecer conforme forem registrados pelo Atlas durante o jogo.
 
+## Atualizações
+
+Se o seu Atlas já tem o botão **Configurações → Verificar atualizações**, use-o para instalar as próximas versões. Quem instalou somente o Livro de Caça pode abrir **Atualizar HS3 Atlas Beta** pelo menu Iniciar. Mantenha o HS3 fechado durante a atualização.
+
 ## O que testar
 
 - Detecção do HS3, instalação e abertura pelo atalho.
@@ -22,4 +28,6 @@ O Atlas importa as coletas disponíveis no save. Avistamentos passam a aparecer 
 
 Ao relatar um problema, informe sua versão do Windows, a build do HS3, os componentes escolhidos e o passo em que ocorreu o erro. Uma captura da mensagem já ajuda. Evite anexar o save ou dados pessoais.
 
-## Tutorial completo do Atlas (mod): https://youtu.be/vmek7mkea5A
+## Tutorial completo do Atlas (mod):
+
+https://youtu.be/vmek7mkea5A
