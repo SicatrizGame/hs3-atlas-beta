@@ -1,25 +1,23 @@
-# HS3 Atlas Beta
+# HS3 Atlas Windows Beta
 
-Teste fechado do Atlas para Windows e do Livro de Caça dentro do Hunting Simulator 3.
+## Baixar e instalar
 
-## Download e requisitos
+[**Baixar o instalador do Atlas Windows beta.7**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.7/Instalar.HS3.Atlas.Windows.Beta.exe)
 
-Abra a [pré-release v0.1.0-beta.2](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.2) e baixe **Instalar HS3 Atlas Beta.exe** na seção **Assets**. Este beta requer Windows de 64 bits e HS3 instalado pela Steam nas builds 26804087 ou 27227606. O instalador inclui o carregador e o importador e funciona sem downloads adicionais.
+**Baixe apenas o arquivo `.exe`.** O `.exe.sig` é a assinatura digital da atualização. O Atlas baixa e verifica a assinatura sozinho ao atualizar pelo aplicativo.
 
-## Instalação
+1. Feche o HS3 e o Atlas, se estiverem abertos.
+2. Execute o instalador e abra **HS3 Atlas Beta** pelo atalho da área de trabalho.
+3. Em uma instalação nova, use **Importar coletas do save** no menu Iniciar com o HS3 fechado. Confira o resultado na aba **Coletas**.
 
-1. Feche o HS3 e aguarde a sincronização do save pela Steam.
-2. Execute o instalador, escolha **Atlas Windows**, **Livro de Caça** ou ambos e clique em **Instalar**.
-3. Abra o Atlas pelo atalho **HS3 Atlas Beta** na área de trabalho. Se instalou o Livro de Caça, confira a opção no menu do jogo.
+Este pacote instala o Atlas Windows. A captura de novos avistamentos e o Livro de Caça dentro do HS3 exigem a integração com o jogo. Ao atualizar uma beta.2 instalada no local padrão, a integração existente fica no jogo.
 
-O Atlas importa as coletas disponíveis no save. Avistamentos passam a aparecer conforme forem registrados pelo Atlas durante o jogo.
+## Atualizar pelo Atlas
 
-## O que testar
+Abra **Configurações → Verificar atualizações**. Quando houver uma versão disponível, leia as novidades e clique em **Atualizar agora**. O Atlas baixa o instalador, verifica a assinatura e reabre quando a instalação termina.
 
-- Detecção do HS3, instalação e abertura pelo atalho.
-- Importação de coletas, registro de um novo avistamento e abertura do Livro de Caça.
-- Desinstalação pelo instalador ou em **Aplicativos instalados** do Windows, com o Atlas e o HS3 fechados. O histórico do beta e o save são preservados.
+## Tutorial e relatos
 
-Ao relatar um problema, informe sua versão do Windows, a build do HS3, os componentes escolhidos e o passo em que ocorreu o erro. Uma captura da mensagem já ajuda. Evite anexar o save ou dados pessoais.
+[Veja o tutorial anterior do Atlas no YouTube](https://youtu.be/vmek7mkea5A). Para instalar ou atualizar a edição Windows atual, siga os passos acima.
 
-## Tutorial completo do Atlas (mod): https://youtu.be/vmek7mkea5A
+Se tiver um problema, informe a versão do Atlas, o passo em que parou e a mensagem exibida. Mantenha seus saves e dados pessoais fora da captura.
