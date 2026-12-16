@@ -1,33 +1,42 @@
 # HS3 Atlas Windows Beta
 
-## Baixar a beta.11
+## Baixar a beta.12
 
-[**Baixar o instalador do Atlas Windows beta.11**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.11/Instalar.HS3.Atlas.Windows.Beta.exe)
+[**Baixar o instalador do Atlas Windows beta.12**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.12/Instalar.HS3.Atlas.Windows.Beta.exe) · [Notas da versão](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.12)
 
 Para instalação manual, baixe apenas o **EXE**. Na atualização pelo aplicativo, o Atlas baixa e verifica a assinatura **.sig** automaticamente.
 
-O Windows pode mostrar **Editor desconhecido (Unknown Publisher)** porque o EXE não tem uma assinatura de publicador reconhecida pelo Windows. A assinatura **.sig** é verificada pelo Atlas. Se o antivírus indicar uma ameaça ou bloquear o arquivo, pare e envie a mensagem do bloqueio.
+O Windows pode mostrar **Editor desconhecido (Unknown Publisher)** porque o EXE não tem uma assinatura de publicador reconhecida pelo Windows. Se o antivírus indicar uma ameaça ou bloquear o arquivo, pare e envie a mensagem do bloqueio.
+
+## Confirmação de avistamento no binóculo
+
+Mire em um animal e pressione **T**. Quando o avistamento for salvo, aparece **✓ Registrado no Atlas** por cerca de dois segundos, logo abaixo de **E · Alternar rastreamento**. O Atlas também pode exibir **Aguarde a identificação do animal** ou **Não foi possível registrar**. O Guia explica cada aviso.
+
+## Outras melhorias
+
+- **Reavistamento** compara idade, fase de vida e genética do mesmo animal. Abra a ficha para ver o que mudou.
+- O histórico exibe genética e potencial quando o jogo fornece esses dados e indica quando o bando ainda não foi confirmado.
+- **Limpar destaque** restaura os filtros anteriores do mapa e mantém a posição da câmera.
+- O Atlas agrupa atualizações da lista durante sequências de avistamentos para reduzir o trabalho com históricos grandes.
+- O instalador repõe o atalho da Área de Trabalho. **Configurações** mostra as pastas do aplicativo, dos dados e dos saves.
 
 ## Instalar ou atualizar
 
 ### Primeira instalação
 
-1. Com o **HS3 pela Steam** instalado e o jogo fechado, execute o instalador da beta.11.
-2. Abra **HS3 Atlas Beta** pelo atalho da área de trabalho. O pacote instala o Atlas Windows e o coletor para registrar avistamentos pelo **T**. O Livro de Caça interno é um componente separado.
-3. Quando o HS3 gravar uma coleta, o Atlas a importa em segundo plano, mesmo com a janela fechada. O atalho **Importar coletas do save** também está disponível no menu Iniciar para importação manual.
+1. Com o **HS3 pela Steam** instalado e o jogo fechado, execute o instalador da beta.12.
+2. Abra **HS3 Atlas Beta** pelo atalho da Área de Trabalho. O pacote inclui o Atlas Windows e o coletor de avistamentos pelo **T**. O Livro de Caça interno é um componente separado.
+3. As coletas são importadas em segundo plano, mesmo com a janela fechada. Para importar manualmente, use **Importar coletas do save** no menu Iniciar.
 
-### Atualizar por cima da beta.2
+### Atualizar pelo botão
 
-1. Feche o HS3 e o Atlas. Execute o EXE da beta.11 sobre a beta.2 instalada no local padrão.
-2. Abra o Atlas Windows e confirme a versão em **Configurações**. A migração preserva o histórico, as preferências, o coletor e o sincronizador que já estavam instalados. Se você já usava o Livro de Caça dentro do HS3, ele permanece instalado.
+Com o HS3 fechado, abra o Atlas Windows e vá em **Configurações → Verificar atualizações → Atualizar agora**. Depois que o Atlas reabrir, confira a versão **0.1.0-beta.12** e seus dados.
 
-### Atualizar da beta.9 ou beta.10 pelo botão
+### Se você ainda usa a beta.2
 
-1. Feche o HS3 e abra o Atlas Windows na versão que você já usa.
-2. Vá em **Configurações → Verificar atualizações**, confira a beta.11 e clique em **Atualizar agora**.
-3. Depois que o Atlas reabrir, confirme **0.1.0-beta.11** em **Configurações** e confira seus dados.
+Baixe manualmente o [instalador da beta.11](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.11/Instalar.HS3.Atlas.Windows.Beta.exe) e feche o HS3 e o Atlas antes de executar. A migração da beta.2 instalada no local padrão mantém o histórico, as preferências e o coletor legado. **Permaneça na beta.11 nesse caso.** A confirmação no binóculo depende do coletor Windows atualizado e ainda está indisponível nessa migração.
 
-Em uma instalação nova ou atualização Windows, se o instalador encontrar um coletor de outro perfil ou um UE4SS incompatível, ele interrompe a instalação para preservar o que já existe. A beta.11 aceita as builds do HS3 26804087 e 27227606.
+O instalador preserva a integração existente quando encontra um coletor de outro perfil ou um UE4SS incompatível. A beta.12 aceita as builds do HS3 **26804087** e **27227606**.
 
 ## Tutorial e relatos
 
