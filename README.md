@@ -2,43 +2,62 @@
 
 Acompanhe seus avistamentos no mapa, consulte as coletas do save e compare as estatísticas de caça no Hunting Simulator 3 para Windows (Steam).
 
-[**⬇ Baixar o HS3 Atlas Windows beta.13 (.exe)**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.13/Instalar.HS3.Atlas.Windows.Beta.exe) · [Notas da versão](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.13) · [Tutorial em vídeo](https://youtu.be/vmek7mkea5A)
+[**⬇ Baixar o HS3 Atlas Windows beta.14 (.exe)**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.14/Instalar.HS3.Atlas.Windows.Beta.exe) · [Notas da versão](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.14) · [Tutorial em vídeo](https://youtu.be/vmek7mkea5A)
 
 Para instalar, baixe **somente o EXE**. Você não precisa de conta no GitHub. O Atlas baixa e verifica o arquivo .sig automaticamente nas atualizações pelo aplicativo.
 
-> **Já usa a beta.12?** Feche o HS3 e vá em **Configurações → Verificar atualizações → Atualizar agora**. Quando o Atlas reabrir, confira se aparece **0.1.0-beta.13** e se seus registros estão lá.
+> **Já usa a beta.13 ou outra versão com atualizador?** Feche o HS3 e vá a **Configurações → Verificar atualizações → Atualizar agora**. Ao reabrir, confira **0.1.0-beta.14** e seus registros.
 >
-> **Ainda usa a beta.2 ou migrou dela para a beta.11?** [Leia a orientação para a beta.2](#beta-2) antes de baixar ou atualizar.
+> **Começou na beta.2?** [Veja como atualizar](#beta-2), mesmo que já tenha instalado outras versões por cima.
 
-## O que mudou na beta.13
+## O que mudou da beta.13 para a beta.14
 
-### Avistamentos e mapa
+### Se você começou na beta.2
 
-**A lista agora abre em Vivos.** Para rever todo o histórico, escolha **Filtros avançados → Situação → Vivos e abatidos**. O filtro apenas oculta animais com morte ou abate registrado. Você também pode selecionar **Abatidos** para ver só esses animais.
+Em algumas instalações, o Atlas Windows recebia as atualizações, mas o jogo continuava carregando o coletor antigo. Por isso, o histórico podia receber o avistamento sem mostrar a confirmação no binóculo.
 
-- **Filtros avançados** reúne sexo, idade, fase de vida, potencial genético, bando e situação. A busca, a reserva, a região e o período ficam à vista.
-- Em **Agrupar por**, clique em qualquer ponto da linha para abrir ou recolher o grupo. A seta mostra o estado, o grupo aberto ganha destaque oliva e o número à direita acompanha os filtros.
-- No **Mapa**, passe o mouse sobre a silhueta de um avistamento. O cartão mostra espécie, sexo, idade, fase de vida, genética atual, potencial genético, data e hora, conforme os dados disponíveis. O selo **Abatido** aparece quando há registro. Se houver vários avistamentos, o cartão usa o registro associado à posição do marcador. Clique para abrir a ficha completa.
+A beta.14 atualiza o coletor e os módulos do importador quando reconhece a instalação original. Mantém um único sincronizador e preserva o Livro de Caça de quem já o instalou. O instalador confere a cópia dos arquivos anteriores, incluindo o EXE e o pacote de interface quando presentes. Reinstalar não mistura arquivos novos com essa cópia.
 
-### Coletas e pelagens raras
+### Binóculo e diagnóstico
 
-Em **Coletas → Cronologia** ou **Por espécie**, depois de abrir uma espécie, filtre por **Fase de vida** ou **Pele rara**. A opção reúne animais albinos, melânicos, malhados e variantes de evento identificados no save. Registros sem essa informação ficam separados. Se a lista ficar vazia, confira os outros filtros antes de concluir que não há pelagens raras.
+- Aguarde a identificação do animal e pressione **T** uma vez. A confirmação **✓ Registrado no Atlas** só aparece após a gravação. Se o painel falhar, o coletor pode tentar exibir o aviso no próximo registro sem repetir a gravação anterior.
+- Se a faixa não aparecer, confira o histórico antes de tentar de novo. Depois, abra **Configurações → Verificar integração**. Compare o coletor instalado com o que aparece no último log do jogo. O registro de que o aviso foi anexado ao painel não garante que ele ficou visível.
+- **Copiar diagnóstico** reúne a versão, a presença do UE4SS, o estado do coletor e do aviso e as datas de alteração dos arquivos de coletas e avistamentos. O resumo omite caminhos pessoais e o texto bruto do log.
 
-### Estatísticas e Guia
+### Mapa
 
-- **Armas** ganhou cartões com a imagem da arma, total de coletas, até três munições e espécies mais frequentes, distância média e tiro mais distante. Clique no recorde para abrir a coleta correspondente.
-- Em **Ver coletas**, a ficha mostra tabelas separadas de munições e espécies e o histórico em largura total. Abra uma coleta ou volte em **Todas as armas** sem perder os filtros.
-- Na primeira abertura de **Armas**, aguarde enquanto o Atlas gera as imagens em segundo plano a partir do HS3 instalado. Funciona com o jogo fechado e sem o Livro de Caça interno. O Atlas reutiliza as imagens, tenta recriar as danificadas e mostra a mira quando a imagem está indisponível.
-- **Entregas** reconhece mais silhuetas de registros antigos, incluindo urso-negro, raposa-vermelha, veado-de-cauda-branca, pato-preto-americano, ganso-canadense e coelho-de-cauda-de-algodão.
-- O **Guia** explica os novos filtros, o cartão do mapa e o alcance de **500 m** dos 11 chamarizes sonoros conferidos. Esse é o raio de detecção da chamada. A resposta depende da espécie e das condições do jogo.
+- **Reserva** e **Descoberta** ficam lado a lado. A barra de ações ganhou ícones. A lista mantém as silhuetas e alinha as contagens. O rodapé separa reserva, marcadores e avistamentos.
+- A camada de avistamentos começa em **Vivos**. Escolha **Abatidos** ou **Vivos e abatidos** para rever outros registros. Mudar o filtro não apaga o histórico.
+- No Colorado, a seta do jogador ocupa menos espaço e cresce só até 4× de zoom. O cone indica a direção quando o jogo fornece essa informação. Na visão geral, passe o mouse sobre a seta para ler **Você**.
 
-### Sincronização e atualizações
+### Avistamentos
 
-Se a tentativa de pausar a importação falhar, o instalador tenta liberar a pausa e avisa se o Windows impedir a recuperação. Nas atualizações iniciadas a partir da beta.13, o Atlas protege o instalador contra alterações desde a verificação até o fim da instalação.
+- Abrir uma espécie, voltar à **Cronologia** ou escolher **Sem agrupamento** coloca os registros mais recentes no topo. Os nomes ficam em uma linha, com rolagem horizontal quando necessário.
+- As colunas têm mais espaço, os grupos destacam as contagens e o botão de filtros avançados indica quantos estão ativos. A tabela aproveita melhor o espaço com a interface ampliada.
+- A ficha mantém **Fechar** acessível e distingue a hora real da hora no jogo. As dicas explicam quando o registro contém só a faixa de potencial do binóculo. O Atlas não inventa percentuais para registros antigos.
+
+### Coletas e troféus
+
+- Os filtros identificados ficam em uma linha e os indicadores de peso e distância liberam espaço para a tabela.
+- A ficha separa resumo do abate, critérios de pontuação, disparos, impactos e danos por órgão ou tecido. A comparação mostra brasão, reserva e identificador de cada animal lado a lado, com medalhas e pontos separados.
+
+### Estatísticas
+
+- **Resumo** distingue o dia do calendário da quantidade de abates e exibe os brasões das medalhas. Recordes e datas seguem o mesmo padrão nas tabelas.
+- **Espécies** separa os totais por sexo. **Armas** organiza munições, espécies e distâncias. Em **Tiros**, a ficha identifica arma e munição e separa o resumo por espécie dos registros individuais.
+- **Cães** distingue o total do save dos dados por cão. **Entregas** mostra a contagem após aplicar os filtros.
+
+### Navegação, Guia e Configurações
+
+A interface destaca a aba ativa, o foco do teclado e o tópico aberto no Guia. Configurações ganhou rolagem própria, seções para atalhos e escala e acesso à verificação de atualizações junto da versão.
+
+### Integridade da distribuição
+
+A compilação exige uma revisão registrada no Git, protege o instalador contra alterações durante a assinatura e confere o pacote novamente antes de gravar a assinatura do canal.
 
 ## Como instalar pela primeira vez
 
-1. Tenha o HS3 instalado pela Steam. Feche o jogo, baixe o EXE no início desta página e execute o instalador. A beta.13 aceita as versões do jogo **26804087** e **27227606**.
+1. Tenha o HS3 instalado pela Steam. Feche o jogo, baixe o EXE no início desta página e execute o instalador. A beta.14 aceita as versões do jogo **26804087** e **27227606**.
 2. Abra **HS3 Atlas Beta** pelo atalho da Área de Trabalho. Em **Configurações**, veja a versão e os caminhos do aplicativo, dos dados e dos saves. O pacote inclui o coletor de avistamentos pelo **T**. O Livro de Caça interno é separado.
 3. As coletas são importadas em segundo plano, mesmo com a janela do Atlas fechada. Para repetir a importação manualmente, use **Importar coletas do save** no menu Iniciar.
 
@@ -47,7 +66,11 @@ Se o instalador informar que há outro coletor ou um UE4SS incompatível, ele pr
 <a id="beta-2"></a>
 ### Orientação para quem usa a beta.2
 
-Feche o HS3 e o Atlas. Baixe manualmente o [instalador da beta.11](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.11/Instalar.HS3.Atlas.Windows.Beta.exe). A migração da beta.2 instalada no local padrão preserva o histórico, as preferências e o coletor antigo. **Permaneça na beta.11 se veio da beta.2.** A confirmação no binóculo depende do coletor Windows atualizado. O suporte a imagens e horários da beta.13 não substitui esse coletor antigo.
+Feche o HS3. Se ainda usa a beta.2 original, feche também o Atlas e execute manualmente o [instalador da beta.14](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.14/Instalar.HS3.Atlas.Windows.Beta.exe). Se você já tem o botão de atualização, use-o normalmente. **Não é necessário passar pela beta.11.**
+
+A migração foi testada em perfis simulados. Ela exige a instalação registrada no local padrão, um único coletor associado ao perfil e UE4SS compatível. Se houver conflito ou aviso de backup danificado, interrompa a instalação e envie a mensagem. Preserve os arquivos existentes.
+
+Depois de atualizar, abra o jogo e faça um avistamento. Confira o histórico e a faixa abaixo do comando E. Se houver divergência, envie o resumo de **Configurações → Verificar integração → Copiar diagnóstico**.
 
 ## Como conferir os avistamentos
 
