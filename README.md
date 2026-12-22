@@ -1,14 +1,53 @@
 # HS3 Atlas Windows Beta
 
-Acompanhe seus avistamentos no mapa, consulte as coletas do save e compare as estatísticas de caça no Hunting Simulator 3 para Windows (Steam).
+Acompanhe a fauna e seus avistamentos no mapa, consulte as coletas do save e compare as estatísticas de caça no Hunting Simulator 3 para Windows (Steam).
 
-[**⬇ Baixar o HS3 Atlas Windows beta.14 (.exe)**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.14/Instalar.HS3.Atlas.Windows.Beta.exe) · [Notas da versão](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.14) · [Tutorial em vídeo](https://youtu.be/vmek7mkea5A)
+[**⬇ Baixar o HS3 Atlas Windows beta.15 (.exe)**](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.15/Instalar.HS3.Atlas.Windows.Beta.exe) · [Notas da versão](https://github.com/SicatrizGame/hs3-atlas-beta/releases/tag/v0.1.0-beta.15) · [Tutorial em vídeo](https://youtu.be/vmek7mkea5A)
 
 Para instalar, baixe **somente o EXE**. Você não precisa de conta no GitHub. O Atlas baixa e verifica o arquivo .sig automaticamente nas atualizações pelo aplicativo.
 
-> **Já usa a beta.13 ou outra versão com atualizador?** Feche o HS3 e vá a **Configurações → Verificar atualizações → Atualizar agora**. Ao reabrir, confira **0.1.0-beta.14** e seus registros.
+> **Já usa a beta.13, a beta.14 ou outra versão com atualizador?** Feche o HS3 e vá a **Configurações → Verificar atualizações → Atualizar agora**. Ao reabrir, confira **0.1.0-beta.15** e seus registros.
 >
 > **Começou na beta.2?** [Veja como atualizar](#beta-2), mesmo que já tenha instalado outras versões por cima.
+
+## O que mudou da beta.14 para a beta.15
+
+### Manejo da fauna
+
+Em **Manejo**, escolha a reserva e, se houver mais de uma partida, o save. A visão geral mostra a demografia da reserva. Consulte as abas de espécies, bandos e indivíduos para entender a composição da população. Dê dois cliques em um bando para localizá-lo no mapa.
+
+- **Renovação** separa animais que entraram na leitura, abates registrados e saídas sem causa conhecida. Uma entrada, por si só, não confirma um nascimento. Uma ausência também não comprova uma morte.
+- **Histórico** mostra o saldo entre leituras. Quando o jogo muda de versão, o Atlas mantém o histórico e inicia uma nova comparação.
+- **Colorado** recupera vínculos de bando mesmo quando o HS3 renumera as referências no save. O Atlas distingue os bandos confirmados das áreas estimadas.
+
+### Potencial e observações no mapa
+
+Passe o mouse sobre um bando para ver a prévia ou clique para abrir a ficha lateral. O **potencial médio** considera os animais do grupo com potencial disponível. A **genética observada** usa os valores dos animais avistados. Confira **Animais avaliados** para saber quantos contribuíram para essa média. Passe o mouse sobre os indicadores no Manejo para consultar as explicações.
+
+Ative **Potencial dos bandos** para comparar grupos. A legenda usa vermelho abaixo de 50%, laranja de 50% até menos de 70%, verde a partir de 70% e cinza quando faltam dados confirmados. Ao desligar a camada, suas cores personalizadas voltam. A seta de posição ganhou contorno mais fino.
+
+### Calendário, previsão e rotina
+
+- No rodapé do **Mapa**, consulte a hora disponível, o dia do ciclo e o clima. Com um bando selecionado, abra os avistamentos dele pelo rodapé.
+- No Colorado, o ano da fauna conta desde o início da reserva, mesmo em partidas anteriores à instalação do Atlas. O calendário acompanha a virada do dia enquanto o jogo aguarda a gravação. A estimativa de idade considera a hora solar da reserva.
+- Abra **Previsão** para ver os períodos em português. A janela destaca o intervalo do último save e identifica as mudanças de data.
+- Em **Rotina da espécie**, simule outro horário na linha do tempo, expanda os períodos para consultar a próxima atividade conhecida e volte à hora disponível. A consulta automática tenta novamente após falhas temporárias. Horários de referência aparecem identificados.
+- O **Guia** explica os indicadores e mostra os limites por sexo quando definidos pelo jogo.
+
+### Compatibilidade com o HS3
+
+| Versão do jogo na Steam | Instalação e coletor | Manejo e imagens de armas |
+|---|---|---|
+| 27503800 | Sim | Sim |
+| 27227606 | Sim | Sim |
+| 26804087 | Sim | Sem suporte nesta versão do jogo |
+
+A beta.15 reconhece a atualização 27503800 e volta a gerar as imagens das armas nessa versão. O leitor do Manejo acompanha a instalação e a atualização, inclusive na migração da beta.2. Você não precisa instalar o Python separadamente.
+
+Quem está na beta.13 pode atualizar diretamente para a beta.15. Depois da instalação, confira a versão em **Configurações** e abra **Manejo** para conferir sua partida.
+
+<details>
+<summary>Novidades anteriores da beta.14</summary>
 
 ## O que mudou da beta.13 para a beta.14
 
@@ -55,9 +94,11 @@ A interface destaca a aba ativa, o foco do teclado e o tópico aberto no Guia. C
 
 A compilação exige uma revisão registrada no Git, protege o instalador contra alterações durante a assinatura e confere o pacote novamente antes de gravar a assinatura do canal.
 
+</details>
+
 ## Como instalar pela primeira vez
 
-1. Tenha o HS3 instalado pela Steam. Feche o jogo, baixe o EXE no início desta página e execute o instalador. A beta.14 aceita as versões do jogo **26804087** e **27227606**.
+1. Tenha o HS3 instalado pela Steam. Feche o jogo, baixe o EXE no início desta página e execute o instalador. A beta.15 aceita as versões do jogo **26804087**, **27227606** e **27503800**.
 2. Abra **HS3 Atlas Beta** pelo atalho da Área de Trabalho. Em **Configurações**, veja a versão e os caminhos do aplicativo, dos dados e dos saves. O pacote inclui o coletor de avistamentos pelo **T**. O Livro de Caça interno é separado.
 3. As coletas são importadas em segundo plano, mesmo com a janela do Atlas fechada. Para repetir a importação manualmente, use **Importar coletas do save** no menu Iniciar.
 
@@ -66,7 +107,7 @@ Se o instalador informar que há outro coletor ou um UE4SS incompatível, ele pr
 <a id="beta-2"></a>
 ### Orientação para quem usa a beta.2
 
-Feche o HS3. Se ainda usa a beta.2 original, feche também o Atlas e execute manualmente o [instalador da beta.14](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.14/Instalar.HS3.Atlas.Windows.Beta.exe). Se você já tem o botão de atualização, use-o normalmente. **Não é necessário passar pela beta.11.**
+Feche o HS3. Se ainda usa a beta.2 original, feche também o Atlas e execute manualmente o [instalador da beta.15](https://github.com/SicatrizGame/hs3-atlas-beta/releases/download/v0.1.0-beta.15/Instalar.HS3.Atlas.Windows.Beta.exe). Se você já tem o botão de atualização, use-o normalmente. **Não é necessário passar pela beta.11.**
 
 A migração foi testada em perfis simulados. Ela exige a instalação registrada no local padrão, um único coletor associado ao perfil e UE4SS compatível. Se houver conflito ou aviso de backup danificado, interrompa a instalação e envie a mensagem. Preserve os arquivos existentes.
 
